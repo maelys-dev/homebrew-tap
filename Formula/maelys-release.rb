@@ -1,10 +1,9 @@
 # typed: strict
 # frozen_string_literal: true
 
-# Rendered by the socle's own tap workflow from this template: 0.68.0,
-# https://github.com/maelys-dev/maelys-release/archive/refs/tags/v0.68.0.tar.gz and 65c032fac03aa7b19b724cdf464d6e1439ff493290d5be8a45d47d85f5226a41 become the source archive of one tag. Nothing new is
-# published -- the archive is the one GitHub builds from the tag, and the
-# release of this repository stays the signed tag alone.
+# The socle's tap workflow fills in the source archive URL, checksum, and
+# version from one tag. The archive is the one GitHub builds from the tag,
+# and the release of this repository stays the signed tag alone.
 #
 # That archive carries INSTALLED.pin, which git expands at archive time, so
 # an installed copy names the commit it was cut from and can write the pin a
@@ -14,8 +13,8 @@ class MaelysRelease < Formula
 
   desc "Shared release mechanics of the Maelys repositories"
   homepage "https://github.com/maelys-dev/maelys-release"
-  url "https://github.com/maelys-dev/maelys-release/archive/refs/tags/v0.68.0.tar.gz"
-  sha256 "65c032fac03aa7b19b724cdf464d6e1439ff493290d5be8a45d47d85f5226a41"
+  url "https://github.com/maelys-dev/maelys-release/archive/refs/tags/v0.69.0.tar.gz"
+  sha256 "cbde37922ba3cd73bcede6483fbd830da64d97cffee11157c3b39e7ae0b74df2"
   license "MPL-2.0"
 
   # The program is Python 3.9 or later, standard library only. git is used by
@@ -38,7 +37,7 @@ class MaelysRelease < Formula
   end
 
   test do
-    assert_match "maelys-release 0.68.0", shell_output("#{bin}/maelys-release version")
+    assert_match "maelys-release 0.69.0", shell_output("#{bin}/maelys-release version")
     # Without the commit the archive carried, no product could be adopted
     # from this copy: the program would refuse rather than pin a guess.
     assert_match(/\A[0-9a-f]{40}\z/, (prefix/"INSTALLED.pin").read.lines[1].strip)
