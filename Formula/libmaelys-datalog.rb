@@ -5,14 +5,14 @@
 class LibmaelysDatalog < Formula
   desc "Bounded Datalog policy engine and public C extension SDK"
   homepage "https://github.com/maelys-dev/maelys-datalog"
-  url "https://github.com/maelys-dev/maelys-datalog/archive/refs/tags/v0.28.0.tar.gz"
-  sha256 "d81b109cf35acd71d177ae6296846d370e08c5b7de902272869eb9379d5ff94c"
+  url "https://github.com/maelys-dev/maelys-datalog/archive/refs/tags/v0.28.1.tar.gz"
+  sha256 "45fd7a31542a08c50f7d60efdd5cde3fa981f489d35e913dba5ee98c958a90ca"
   license "MPL-2.0"
 
   bottle do
-    root_url "https://github.com/maelys-dev/maelys-datalog/releases/download/v0.28.0"
-    sha256 cellar: :any, arm64_tahoe:   "7ad05aaa71e403e00dedafc08e4c217c8c538a3ca5bf46462e243581ec95594e"
-    sha256 cellar: :any, arm64_sequoia: "c550461733bff1b05bd5dc9021691f3858f28440c322ba1cf24afe42b43a531b"
+    root_url "https://github.com/maelys-dev/maelys-datalog/releases/download/v0.28.1"
+    sha256 cellar: :any, arm64_tahoe:   "d5641c6a4c1b50c1037a062a37314470a1a3883a474fdd525bca787dfe0fc56a"
+    sha256 cellar: :any, arm64_sequoia: "deded720d04dbd1b7f12e263e43c3af2d707a66706a03cfa83fc87d1e6ff5b4b"
   end
 
   depends_on "cmake" => :build
