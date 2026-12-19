@@ -5,14 +5,14 @@
 class MaelysDatalog < Formula
   desc "Command-line policy validation, solving and explanations for Maelys Datalog"
   homepage "https://github.com/maelys-dev/maelys-datalog-cli"
-  url "https://github.com/maelys-dev/maelys-datalog-cli/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "bf6c4754fa1073fc70a01d1827b2822f721d77a14a81de3930842b524a73c5e8"
+  url "https://github.com/maelys-dev/maelys-datalog-cli/archive/refs/tags/v0.7.1.tar.gz"
+  sha256 "690f4c50839461198414385ea4c15e0975d5b49ded0ba7a85ee9a7d05a8ab2f7"
   license "MPL-2.0"
 
   bottle do
-    root_url "https://github.com/maelys-dev/maelys-datalog-cli/releases/download/v0.7.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "f1f201d7291c548cda6c9a5756e1a9bde818ee3fa7e0e49692fdf0f771261e97"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "5a834d2e57f15b063af2f2f8b3a7d9d9fbf6d00e31bbaae8754b03b8468fdae9"
+    root_url "https://github.com/maelys-dev/maelys-datalog-cli/releases/download/v0.7.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "8bf4ac6ae58e78338afb857b2916f2bfa454eae49b737b02eb27093572d64871"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "057b52d07445cac58e51784ec4479ca4c27572a27fc93bd11e245b97675fed77"
   end
 
   depends_on "git" => :build
@@ -41,7 +41,7 @@ class MaelysDatalog < Formula
 
   test do
     assert_path_exists man1/"maelys-datalog.1"
-    assert_equal "maelys-datalog 0.7.0",
+    assert_equal "maelys-datalog 0.7.1",
                  shell_output("#{bin}/maelys-datalog version").strip
     (testpath/"domain.json").write <<~JSON
       {"format":"maelys-datalog-domain-v1","name":"brew_smoke","predicates":[{"name":"input","arity":1,"role":"edb"},{"name":"allow","arity":1,"role":"idb","query":true}],"atoms":[]}
