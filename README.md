@@ -4,7 +4,7 @@ Homebrew formulae for Maelys tools. Works on macOS and Linux.
 
 ```sh
 brew trust maelys-dev/tap
-brew install maelys-dev/tap/mcp-runtime
+brew install maelys-dev/tap/maelys-datalog
 ```
 
 The first line is needed once. Since version 6.0.0, Homebrew loads a formula
@@ -22,6 +22,7 @@ the code they contain. To trust less, name each formula it asks for with
 `brew trust --formula maelys-dev/tap/NAME`. `brew untrust maelys-dev/tap`
 takes the trust back. See [Tap Trust](https://docs.brew.sh/Tap-Trust).
 
-`mcp-runtime` builds from source and installs the `maelys-mcp` host, the static
-library `libmaelys_mcp.a`, and the public headers. See the project at
-https://github.com/maelys-dev/mcp-runtime
+`maelys-datalog` installs the `maelys-datalog` command, which validates,
+solves and explains Maelys Datalog policies, with its manual page. It depends
+on `libmaelys-datalog` of this tap, which is why the first line is needed.
+See the project at https://github.com/maelys-dev/maelys-datalog-cli
