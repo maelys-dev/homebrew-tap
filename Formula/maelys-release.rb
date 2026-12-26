@@ -13,8 +13,8 @@ class MaelysRelease < Formula
 
   desc "Shared release mechanics of the Maelys repositories"
   homepage "https://github.com/maelys-dev/maelys-release"
-  url "https://github.com/maelys-dev/maelys-release/archive/refs/tags/v0.70.0.tar.gz"
-  sha256 "fd51de0d97fbf684dafdf4cc9b8fa3a54c278d2f9b09da0f0741f313d41cdf8f"
+  url "https://github.com/maelys-dev/maelys-release/archive/refs/tags/v0.71.0.tar.gz"
+  sha256 "3a0b09bccf3c554c75f342e054d41628a7cfc6fd37fdeae63f15f7517ea52651"
   license "MPL-2.0"
 
   # The program is Python 3.9 or later, standard library only. git is used by
@@ -37,7 +37,7 @@ class MaelysRelease < Formula
   end
 
   test do
-    assert_match "maelys-release 0.70.0", shell_output("#{bin}/maelys-release version")
+    assert_match "maelys-release 0.71.0", shell_output("#{bin}/maelys-release version")
     # Without the commit the archive carried, no product could be adopted
     # from this copy: the program would refuse rather than pin a guess.
     assert_match(/\A[0-9a-f]{40}\z/, (prefix/"INSTALLED.pin").read.lines[1].strip)
