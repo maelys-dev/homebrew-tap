@@ -8,14 +8,14 @@
 class MaelysPilot < Formula
   desc "Smallest product the Maelys socle can release, kept to try its writes"
   homepage "https://github.com/maelys-dev/maelys-pilot"
-  url "https://github.com/maelys-dev/maelys-pilot/archive/refs/tags/v0.4.19.tar.gz"
-  sha256 "f3fab5cd1bf9c78cce4a52ea395ce6eb8b088cfa88627bc7d25159e653aa1dc5"
+  url "https://github.com/maelys-dev/maelys-pilot/archive/refs/tags/v0.4.20.tar.gz"
+  sha256 "063c5a0d6dcd4bd79a39c3b9f964047cf7aba048529f414d87d8e018f69a891d"
   license "MPL-2.0"
 
   bottle do
-    root_url "https://github.com/maelys-dev/maelys-pilot/releases/download/v0.4.19"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "1617693858d24c700acff58093f218fea3354d5fb7a6f5355c419cc214274df0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "1307ae440c1363d351df2c027121fff84ff3866cfe62b68b6bbf60ffd256f524"
+    root_url "https://github.com/maelys-dev/maelys-pilot/releases/download/v0.4.20"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "23d4418cf15ef8411565ebb89c601597f36deb24b94aa337e33590afb872d031"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "04d5c793865afb460ce76ad9bfcb4e716457678b3d350f8fb6daa2ea044e6b02"
   end
 
   def install
