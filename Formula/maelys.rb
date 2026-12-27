@@ -6,14 +6,14 @@
 class Maelys < Formula
   desc "Command that runs every installed Maelys tool under one name"
   homepage "https://github.com/maelys-dev/maelys-cli"
-  url "https://github.com/maelys-dev/maelys-cli/archive/refs/tags/v0.16.0.tar.gz"
-  sha256 "749368c4f96d9064f4142a80608517ba8385ac5e8b5f886bacc31f071070a9ce"
+  url "https://github.com/maelys-dev/maelys-cli/archive/refs/tags/v0.16.1.tar.gz"
+  sha256 "c6e47a25ee36e82b721e26686a006bd97c0eb4dcb3dfff2112628c3beb47cb5e"
   license "MPL-2.0"
 
   bottle do
-    root_url "https://github.com/maelys-dev/maelys-cli/releases/download/v0.16.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "e5860ec33b1aba5dfc6d3d3830b50f2fac1c5050222218e4324453604850e685"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "d1e395f99e2181bc352b7c5bd788e2eb93044d4d892ad68250037a2846ee4f08"
+    root_url "https://github.com/maelys-dev/maelys-cli/releases/download/v0.16.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "ce762e34fd4f2a8f0b1b24fadccf6f2a6b57a8015f2e21559578b4b5c7f7c380"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "3cb231c9fa66175d994e5f16d7caf621514282c37ab44256e7430da07eac88f3"
   end
 
   depends_on "libmaelys-json" => :build
